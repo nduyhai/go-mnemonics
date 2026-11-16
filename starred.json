@@ -1,5 +1,98 @@
 [
   {
+    "name": "Tencent/LoopForge",
+    "url": "https://github.com/Tencent/LoopForge",
+    "description": "Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex and Claude Code with scripts and human approval gates. Includes Local workflows for coding assistants.",
+    "language": "Go",
+    "topics": [
+      "agent-orchestration",
+      "agentic-workflow",
+      "ai-agents",
+      "ai-coding",
+      "claude-code",
+      "code-review",
+      "codebuddy",
+      "codex",
+      "coding-agents",
+      "cursor",
+      "developer-tools",
+      "human-on-the-loop",
+      "llm",
+      "mcp",
+      "multi-agent",
+      "sdlc",
+      "self-hosted",
+      "sop",
+      "workflow-automation",
+      "workflow-engine"
+    ]
+  },
+  {
+    "name": "JoelTeoGom/distributed-scheduler",
+    "url": "https://github.com/JoelTeoGom/distributed-scheduler",
+    "description": "Distributed job scheduler in Go: at and cron as a service. HTTP jobs with priorities, retries, DLQ and execution history. MySQL as the job queue (SKIP LOCKED + leases), Cassandra for history.",
+    "language": "Go",
+    "topics": []
+  },
+  {
+    "name": "openai/codex-security",
+    "url": "https://github.com/openai/codex-security",
+    "description": "OpenAI's Codex Security CLI and TypeScript SDK for finding, validating, and fixing security vulnerabilities. npm: https://www.npmjs.com/package/@openai/codex-security",
+    "language": "TypeScript",
+    "topics": [
+      "ai-security",
+      "application-security",
+      "cli",
+      "code-scanning",
+      "codex",
+      "codex-security",
+      "cybersecurity",
+      "devsecops",
+      "nodejs",
+      "npm",
+      "openai",
+      "sdk",
+      "security",
+      "typescript",
+      "vulnerability-scanning"
+    ]
+  },
+  {
+    "name": "cskwork/scopeweaver",
+    "url": "https://github.com/cskwork/scopeweaver",
+    "description": "ScopeWeaver: English and Korean localization of ARTEX, with preserved AGPL-3.0 attribution.",
+    "language": "Go",
+    "topics": []
+  },
+  {
+    "name": "usestrix/strix",
+    "url": "https://github.com/usestrix/strix",
+    "description": "Open-source AI penetration testing tool to find and fix your app’s vulnerabilities.",
+    "language": "Python",
+    "topics": [
+      "agents",
+      "ai-hacking",
+      "ai-penetration-testing",
+      "ai-pentesting",
+      "ai-security",
+      "artificial-intelligence",
+      "bug-bounty",
+      "code-quality",
+      "ctf-tools",
+      "cybersecurity",
+      "cybersecurity-tools",
+      "ethical-hacking",
+      "hacking",
+      "llm-security",
+      "offensive-security",
+      "penetration-testing",
+      "pentesting-tools",
+      "red-teaming",
+      "security",
+      "security-automation"
+    ]
+  },
+  {
     "name": "vercel-labs/agent-browser",
     "url": "https://github.com/vercel-labs/agent-browser",
     "description": "Browser automation CLI for AI agents",
@@ -565,17 +658,19 @@
   {
     "name": "langfuse/langfuse",
     "url": "https://github.com/langfuse/langfuse",
-    "description": "🪢 Open source agent evals \u0026 observability: Trace, evaluate, and improve LLM applications with one open platform.",
+    "description": "🪢 Open source AI engineering platform: AI Gateway, agent observability, evals, and prompt/skill management, built on OpenTelemetry. One open platform for every AI call and every agent. Self-host or use Langfuse Cloud.",
     "language": "TypeScript",
     "topics": [
+      "ai-gateway",
       "analytics",
-      "autogen",
       "evaluation",
+      "gateway",
       "langchain",
       "large-language-models",
       "llama-index",
       "llm",
       "llm-evaluation",
+      "llm-gateway",
       "llm-observability",
       "llmops",
       "monitoring",
@@ -585,8 +680,7 @@
       "playground",
       "prompt-engineering",
       "prompt-management",
-      "self-hosted",
-      "ycombinator"
+      "self-hosted"
     ]
   },
   {
@@ -1074,7 +1168,7 @@
     "name": "AI-Unified-Process/marketplace",
     "url": "https://github.com/AI-Unified-Process/marketplace",
     "description": "",
-    "language": "Java",
+    "language": "Python",
     "topics": []
   },
   {
@@ -1156,20 +1250,24 @@
   {
     "name": "codewhale-hq/Codewhale",
     "url": "https://github.com/codewhale-hq/Codewhale",
-    "description": "Open-source agent for the terminal written in Rust. Use any provider or model. Issues \u0026 PRs always welcome",
+    "description": "An open-source coding agent for your terminal, written in Rust. It works with any model, can split one task across several agents, and every line of it is yours to read.",
     "language": "Rust",
     "topics": [
+      "agent-client-protocol",
       "agent-orchestration",
       "ai-agent",
+      "ai-coding",
       "cli",
-      "codewhale",
       "coding-agent",
+      "deepseek",
       "developer-tools",
-      "local-first",
+      "llm",
+      "local-llm",
       "mcp",
       "multi-agent",
-      "multi-model",
+      "ollama",
       "open-source",
+      "openai-compatible",
       "rust",
       "terminal",
       "tui"
@@ -1777,7 +1875,7 @@
     "name": "opensandbox-group/OpenSandbox",
     "url": "https://github.com/opensandbox-group/OpenSandbox",
     "description": "Secure, Fast, and Extensible Sandbox runtime for AI agents.",
-    "language": "Python",
+    "language": "Go",
     "topics": [
       "aaif",
       "ai",
@@ -2504,6 +2602,7 @@
       "go",
       "java",
       "javascript",
+      "production",
       "python",
       "r2c",
       "ruby",
@@ -3112,7 +3211,6 @@
     "description": "Arconia is a framework that acts as an add-on for Spring Boot, designed to enhance modern enterprise applications built with Java. You can add Arconia to an existing Spring Boot application to boost developer experience, reduce boilerplate, and seamlessly adopt cloud native patterns.",
     "language": "Java",
     "topics": [
-      "ai",
       "cloud-native",
       "dev-services",
       "developer-experience",
@@ -5269,7 +5367,7 @@
   {
     "name": "origin-brain/rust-by-practice",
     "url": "https://github.com/origin-brain/rust-by-practice",
-    "description": "Rust By Practice will evolve into Origin.",
+    "description": "Practice your rust skill hardly",
     "language": "Rust",
     "topics": [
       "example",
@@ -8188,10 +8286,12 @@
     "description": "Build smaller, faster, and more secure desktop and mobile applications with a web frontend.",
     "language": "Rust",
     "topics": [
-      "desktop-app",
+      "app-framework",
+      "cross-platform",
+      "desktop",
+      "gui",
       "high-performance",
-      "mobile-app",
-      "native-app",
+      "mobile",
       "rust",
       "web-frontend",
       "webview"
@@ -8252,8 +8352,8 @@
     ]
   },
   {
-    "name": "electric-sql/pglite",
-    "url": "https://github.com/electric-sql/pglite",
+    "name": "electric-sql/electric-pglite",
+    "url": "https://github.com/electric-sql/electric-pglite",
     "description": "Embeddable Postgres with real-time, reactive bindings.",
     "language": "TypeScript",
     "topics": [
@@ -11344,7 +11444,7 @@
     "name": "bytebase/bytebase",
     "url": "https://github.com/bytebase/bytebase",
     "description": "Database governance built for humans and agents — controlling changes and access across every major database.",
-    "language": "Go",
+    "language": "TypeScript",
     "topics": [
       "cicd",
       "data-governance",
@@ -11662,7 +11762,7 @@
   {
     "name": "pgrok/pgrok",
     "url": "https://github.com/pgrok/pgrok",
-    "description": "Poor man's ngrok - a multi-tenant HTTP/TCP reverse tunnel solution through SSH remote port forwarding",
+    "description": "Self-hosted, multi-tenant networking platform for exposing HTTP services and raw TCP connections",
     "language": "Go",
     "topics": [
       "go",
@@ -17162,9 +17262,9 @@
       "cloud",
       "docker",
       "federation",
-      "hacktoberfest",
       "hydra",
       "identity",
+      "mcp",
       "oauth",
       "oauth-provider",
       "oauth2",

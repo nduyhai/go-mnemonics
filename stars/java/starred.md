@@ -1,10 +1,9 @@
 # 🌟 Java Repositories Starred by [@nduyhai](https://github.com/nduyhai)
 
-Auto-generated on 2026-11-09T09:34:56Z
+Auto-generated on 2026-11-16T09:23:54Z
 
 | Name | Description | Topics |
 |------|-------------|-------|
-| [AI-Unified-Process/marketplace](https://github.com/AI-Unified-Process/marketplace) |  |  |
 | [Albertoimpl/spring-cloud-gateway-grpc](https://github.com/Albertoimpl/spring-cloud-gateway-grpc) | Blog post describing how to enable gRPC support in the latest Spring Cloud Gateway | [grpc](https://github.com/topics/grpc), [java](https://github.com/topics/java), [spring](https://github.com/topics/spring) |
 | [Angel-ML/angel](https://github.com/Angel-ML/angel) | A Flexible and Powerful Parameter Server for large-scale machine learning | [high-dimensional](https://github.com/topics/high-dimensional), [machine-learning](https://github.com/topics/machine-learning), [model](https://github.com/topics/model) |
 | [Apicurio/apicurio-registry](https://github.com/Apicurio/apicurio-registry) | An API/Schema registry - stores APIs and Schemas. |  |
@@ -105,7 +104,7 @@ Auto-generated on 2026-11-09T09:34:56Z
 | [apolloconfig/apollo](https://github.com/apolloconfig/apollo) | Apollo is a reliable configuration management system suitable for microservice configuration management scenarios. | [config-management](https://github.com/topics/config-management), [configuration-management](https://github.com/topics/configuration-management), [distributed-configuration](https://github.com/topics/distributed-configuration) |
 | [apollographql/federation-jvm](https://github.com/apollographql/federation-jvm) | JVM support for Apollo Federation | [federation](https://github.com/topics/federation), [graphql](https://github.com/topics/graphql), [java](https://github.com/topics/java) |
 | [aragozin/jvm-tools](https://github.com/aragozin/jvm-tools) | Small set of tools for JVM troublshooting, monitoring and profiling. |  |
-| [arconia-io/arconia](https://github.com/arconia-io/arconia) | Arconia is a framework that acts as an add-on for Spring Boot, designed to enhance modern enterprise applications built with Java. You can add Arconia to an existing Spring Boot application to boost developer experience, reduce boilerplate, and seamlessly adopt cloud native patterns. | [ai](https://github.com/topics/ai), [cloud-native](https://github.com/topics/cloud-native), [dev-services](https://github.com/topics/dev-services) |
+| [arconia-io/arconia](https://github.com/arconia-io/arconia) | Arconia is a framework that acts as an add-on for Spring Boot, designed to enhance modern enterprise applications built with Java. You can add Arconia to an existing Spring Boot application to boost developer experience, reduce boilerplate, and seamlessly adopt cloud native patterns. | [cloud-native](https://github.com/topics/cloud-native), [dev-services](https://github.com/topics/dev-services), [developer-experience](https://github.com/topics/developer-experience) |
 | [ashishps1/awesome-leetcode-resources](https://github.com/ashishps1/awesome-leetcode-resources) | Awesome LeetCode resources to learn Data Structures and Algorithms and prepare for Coding Interviews. | [algorithms](https://github.com/topics/algorithms), [coding](https://github.com/topics/coding), [data-structures](https://github.com/topics/data-structures) |
 | [ashishps1/awesome-low-level-design](https://github.com/ashishps1/awesome-low-level-design) | Learn Low Level Design (LLD) and prepare for interviews using free resources. | [awesome](https://github.com/topics/awesome), [design-patterns](https://github.com/topics/design-patterns), [interview](https://github.com/topics/interview) |
 | [awaitility/awaitility](https://github.com/awaitility/awaitility) | Awaitility is a small Java DSL for synchronizing asynchronous operations | [asynchronous](https://github.com/topics/asynchronous), [awaitility](https://github.com/topics/awaitility), [java](https://github.com/topics/java) |
