@@ -1,6 +1,6 @@
 # 🌟 Rust Repositories Starred by [@nduyhai](https://github.com/nduyhai)
 
-Auto-generated on 2026-11-16T09:23:54Z
+Auto-generated on 2026-11-23T10:35:47Z
 
 | Name | Description | Topics |
 |------|-------------|-------|
@@ -20,6 +20,7 @@ Auto-generated on 2026-11-16T09:23:54Z
 | [akitaonrails/ai-memory](https://github.com/akitaonrails/ai-memory) | Solution for long term memory for agent coding CLIs and to facilitate handoff between different agent vendors |  |
 | [ankitects/anki](https://github.com/ankitects/anki) | Anki is a smart spaced repetition flashcard program |  |
 | [aome510/spotify-player](https://github.com/aome510/spotify-player) | A Spotify player in the terminal with full feature parity | [cli](https://github.com/topics/cli), [music](https://github.com/topics/music), [music-player](https://github.com/topics/music-player) |
+| [apache/maka](https://github.com/apache/maka) | Apache Maka (Incubating) is a high-performance agent workspace that keeps a complete record of everything it did. | [agent-runtime](https://github.com/topics/agent-runtime), [ai](https://github.com/topics/ai), [ai-agent](https://github.com/topics/ai-agent) |
 | [awslabs/mountpoint-s3](https://github.com/awslabs/mountpoint-s3) | A simple, high-throughput file client for mounting an Amazon S3 bucket as a local file system. | [aws](https://github.com/topics/aws), [filesystem](https://github.com/topics/filesystem), [fuse](https://github.com/topics/fuse) |
 | [block/buzz](https://github.com/block/buzz) | A hive mind communication platform |  |
 | [brave/adblock-rust](https://github.com/brave/adblock-rust) | Brave's Rust-based adblock engine |  |
@@ -28,7 +29,7 @@ Auto-generated on 2026-11-16T09:23:54Z
 | [cloudflare/quiche](https://github.com/cloudflare/quiche) | 🥧 Savoury implementation of the QUIC transport protocol and HTTP/3 | [http3](https://github.com/topics/http3), [network-programming](https://github.com/topics/network-programming), [protocol](https://github.com/topics/protocol) |
 | [cloudflare/workers-rs](https://github.com/cloudflare/workers-rs) | Write Cloudflare Workers in 100% Rust via WebAssembly | [cloudflare](https://github.com/topics/cloudflare), [ffi](https://github.com/topics/ffi), [rust](https://github.com/topics/rust) |
 | [codewhale-hq/Codewhale](https://github.com/codewhale-hq/Codewhale) | An open-source coding agent for your terminal, written in Rust. It works with any model, can split one task across several agents, and every line of it is yours to read. | [agent-client-protocol](https://github.com/topics/agent-client-protocol), [agent-orchestration](https://github.com/topics/agent-orchestration), [ai-agent](https://github.com/topics/ai-agent) |
-| [dandavison/delta](https://github.com/dandavison/delta) | A syntax-highlighting pager for git, diff, grep, rg --json, and blame output | [color-themes](https://github.com/topics/color-themes), [delta](https://github.com/topics/delta), [diff](https://github.com/topics/diff) |
+| [dandavison/delta](https://github.com/dandavison/delta) | A syntax-highlighting interface for git, diff, blame, and grep/ripgrep | [color-themes](https://github.com/topics/color-themes), [delta](https://github.com/topics/delta), [diff](https://github.com/topics/diff) |
 | [dragonflyoss/nydus](https://github.com/dragonflyoss/nydus) | Nydus - a reliable, high-performance on-demand load filesytem framework for container image and data distribution. | [accelerator](https://github.com/topics/accelerator), [container](https://github.com/topics/container), [container-image](https://github.com/topics/container-image) |
 | [ekzhang/bore](https://github.com/ekzhang/bore) | 🕳 bore is a simple CLI tool for making tunnels to localhost | [cli](https://github.com/topics/cli), [localhost](https://github.com/topics/localhost), [networking](https://github.com/topics/networking) |
 | [eythaann/Seelen-UI](https://github.com/eythaann/Seelen-UI) | The Fully Customizable Desktop Environment for Windows 10/11. | [app-launcher](https://github.com/topics/app-launcher), [desktop-application](https://github.com/topics/desktop-application), [dock](https://github.com/topics/dock) |

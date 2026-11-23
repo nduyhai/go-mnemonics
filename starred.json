@@ -179,7 +179,7 @@
   {
     "name": "JuliusBrussee/caveman",
     "url": "https://github.com/JuliusBrussee/caveman",
-    "description": "🪨 why use many token when few token do trick. Viral skill + proxy for coding agents that cuts 65% of tokens by talking like a caveman.",
+    "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
     "language": "Go",
     "topics": [
       "ai",
@@ -277,7 +277,7 @@
   {
     "name": "stablyai/orca",
     "url": "https://github.com/stablyai/orca",
-    "description": "Orca lets you run a fleet of coding agents (e.g. Claude Code, Codex) with your own subscription. Available on desktop, mobile and remote runtime.",
+    "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
     "language": "TypeScript",
     "topics": [
       "agent-ide",
@@ -421,7 +421,7 @@
   {
     "name": "cathrynlavery/diagram-design",
     "url": "https://github.com/cathrynlavery/diagram-design",
-    "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 45 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+    "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
     "language": "HTML",
     "topics": [
       "agent-skills",
@@ -720,7 +720,7 @@
     "name": "apache/maka",
     "url": "https://github.com/apache/maka",
     "description": "Apache Maka (Incubating) is a high-performance agent workspace that keeps a complete record of everything it did.",
-    "language": "TypeScript",
+    "language": "Rust",
     "topics": [
       "agent-runtime",
       "ai",
@@ -728,14 +728,14 @@
       "apache",
       "cli",
       "desktop",
-      "electron",
       "event-sourcing",
       "incubator",
       "llm",
       "local-first",
       "maka",
+      "rust",
       "tool-use",
-      "typescript"
+      "tui"
     ]
   },
   {
@@ -1327,7 +1327,7 @@
   {
     "name": "tractorjuice/arc-kit",
     "url": "https://github.com/tractorjuice/arc-kit",
-    "description": "The Enterprise Architecture Governance Harness — strategy, architecture, delivery, and assurance using AI coding assistants",
+    "description": "Enterprise architecture governance for Claude Code and other AI coding assistants. 76 commands draft requirements, business cases and design reviews.",
     "language": "JavaScript",
     "topics": [
       "ai-agents",
@@ -1336,6 +1336,7 @@
       "architecture-governance",
       "arckit",
       "claude-code",
+      "claude-code-plugin",
       "codex-cli",
       "compliance",
       "enterprise-architecture",
@@ -1343,7 +1344,6 @@
       "github-copilot",
       "govtech",
       "mcp",
-      "model-context-protocol",
       "opencode",
       "procurement",
       "public-sector",
@@ -3267,7 +3267,7 @@
   {
     "name": "dandavison/delta",
     "url": "https://github.com/dandavison/delta",
-    "description": "A syntax-highlighting pager for git, diff, grep, rg --json, and blame output",
+    "description": "A syntax-highlighting interface for git, diff, blame, and grep/ripgrep",
     "language": "Rust",
     "topics": [
       "color-themes",
@@ -3277,7 +3277,8 @@
       "git-delta",
       "pager",
       "rust",
-      "syntax-highlighter"
+      "syntax-highlighter",
+      "tui"
     ]
   },
   {
@@ -8004,7 +8005,7 @@
     "name": "elizaOS/eliza",
     "url": "https://github.com/elizaOS/eliza",
     "description": "Open source agentic operating system",
-    "language": "TypeScript",
+    "language": "Java",
     "topics": [
       "agent",
       "agentic",
@@ -8352,8 +8353,8 @@
     ]
   },
   {
-    "name": "electric-sql/electric-pglite",
-    "url": "https://github.com/electric-sql/electric-pglite",
+    "name": "electric-sql/pglite",
+    "url": "https://github.com/electric-sql/pglite",
     "description": "Embeddable Postgres with real-time, reactive bindings.",
     "language": "TypeScript",
     "topics": [
@@ -18137,29 +18138,29 @@
   {
     "name": "netdata/netdata",
     "url": "https://github.com/netdata/netdata",
-    "description": "The fastest path to AI-powered full stack observability, even for lean teams.",
+    "description": "Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE · OpenTelemetry · SNMP · NetFlow/IPFIX/sFlow · IPMI · Redfish · 2000+ integrations",
     "language": "Go",
     "topics": [
       "ai",
-      "alerting",
-      "cncf",
+      "anomaly-detection",
+      "dashboard",
       "data-visualization",
       "database",
       "devops",
       "docker",
       "grafana",
-      "influxdb",
       "kubernetes",
       "linux",
-      "machine-learning",
       "mcp",
-      "mongodb",
       "monitoring",
       "mysql",
       "netdata",
       "observability",
+      "opentelemetry",
       "postgresql",
-      "prometheus"
+      "prometheus",
+      "self-hosted",
+      "sysadmin"
     ]
   },
   {
@@ -19425,8 +19426,8 @@
     ]
   },
   {
-    "name": "google/gvisor",
-    "url": "https://github.com/google/gvisor",
+    "name": "gvisor/gvisor",
+    "url": "https://github.com/gvisor/gvisor",
     "description": "Application Kernel for Containers",
     "language": "Go",
     "topics": [

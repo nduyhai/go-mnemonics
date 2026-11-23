@@ -1,6 +1,6 @@
 # 🌟 Java Repositories Starred by [@nduyhai](https://github.com/nduyhai)
 
-Auto-generated on 2026-11-16T09:23:54Z
+Auto-generated on 2026-11-23T10:35:47Z
 
 | Name | Description | Topics |
 |------|-------------|-------|
@@ -149,6 +149,7 @@ Auto-generated on 2026-11-16T09:23:54Z
 | [eclipse-vertx/vert.x](https://github.com/eclipse-vertx/vert.x) | Vert.x is a tool-kit for building reactive applications on the JVM | [concurrency](https://github.com/topics/concurrency), [event-loop](https://github.com/topics/event-loop), [high-performance](https://github.com/topics/high-performance) |
 | [elastic/apm-agent-java](https://github.com/elastic/apm-agent-java) |  | [apm](https://github.com/topics/apm), [tracing](https://github.com/topics/tracing) |
 | [elastic/elasticsearch](https://github.com/elastic/elasticsearch) | Free and Open Source, Distributed, RESTful Search Engine | [elasticsearch](https://github.com/topics/elasticsearch), [java](https://github.com/topics/java), [search-engine](https://github.com/topics/search-engine) |
+| [elizaOS/eliza](https://github.com/elizaOS/eliza) | Open source agentic operating system | [agent](https://github.com/topics/agent), [agentic](https://github.com/topics/agentic), [ai](https://github.com/topics/ai) |
 | [escline/InstallCert](https://github.com/escline/InstallCert) | Java program to retrieve server certificate that can be added to local keystore |  |
 | [eventuate-tram/eventuate-tram-core](https://github.com/eventuate-tram/eventuate-tram-core) | Transactional messaging for microservices |  |
 | [eventuate-tram/eventuate-tram-sagas](https://github.com/eventuate-tram/eventuate-tram-sagas) | Sagas for microservices |  |

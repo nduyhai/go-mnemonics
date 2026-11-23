@@ -1,6 +1,6 @@
 # 🌟 Go Repositories Starred by [@nduyhai](https://github.com/nduyhai)
 
-Auto-generated on 2026-11-16T09:23:54Z
+Auto-generated on 2026-11-23T10:35:47Z
 
 | Name | Description | Topics |
 |------|-------------|-------|
@@ -23,7 +23,7 @@ Auto-generated on 2026-11-16T09:23:54Z
 | [IBM/sarama](https://github.com/IBM/sarama) | Sarama is a Go library for Apache Kafka. | [go](https://github.com/topics/go), [kafka](https://github.com/topics/kafka), [kafka-client](https://github.com/topics/kafka-client) |
 | [JetBrains/go-modern-guidelines](https://github.com/JetBrains/go-modern-guidelines) | Help AI coding agents write modern Go | [ai-agents](https://github.com/topics/ai-agents), [coding-agent](https://github.com/topics/coding-agent), [developer-tools](https://github.com/topics/developer-tools) |
 | [JoelTeoGom/distributed-scheduler](https://github.com/JoelTeoGom/distributed-scheduler) | Distributed job scheduler in Go: at and cron as a service. HTTP jobs with priorities, retries, DLQ and execution history. MySQL as the job queue (SKIP LOCKED + leases), Cassandra for history. |  |
-| [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) | 🪨 why use many token when few token do trick. Viral skill + proxy for coding agents that cuts 65% of tokens by talking like a caveman. | [ai](https://github.com/topics/ai), [anthropic](https://github.com/topics/anthropic), [caveman](https://github.com/topics/caveman) |
+| [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) | why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable. | [ai](https://github.com/topics/ai), [anthropic](https://github.com/topics/anthropic), [caveman](https://github.com/topics/caveman) |
 | [Masterminds/sprig](https://github.com/Masterminds/sprig) | Useful template functions for Go templates. | [go](https://github.com/topics/go), [template](https://github.com/topics/template), [templates](https://github.com/topics/templates) |
 | [Masterminds/squirrel](https://github.com/Masterminds/squirrel) | Fluent SQL generation for golang |  |
 | [Oudwins/zog](https://github.com/Oudwins/zog) | Go with Zod inspired simple schema validation | [error-handling](https://github.com/topics/error-handling), [golang](https://github.com/topics/golang), [runtime-validation](https://github.com/topics/runtime-validation) |
@@ -199,7 +199,6 @@ Auto-generated on 2026-11-16T09:23:54Z
 | [google/go-querystring](https://github.com/google/go-querystring) | go-querystring is Go library for encoding structs into URL query strings. | [query-string](https://github.com/topics/query-string), [querystring](https://github.com/topics/querystring) |
 | [google/go-safeweb](https://github.com/google/go-safeweb) | Secure-by-default HTTP servers in Go. | [golang](https://github.com/topics/golang), [http](https://github.com/topics/http), [http-server](https://github.com/topics/http-server) |
 | [google/grumpy](https://github.com/google/grumpy) | Grumpy is a Python to Go source code transcompiler and runtime. |  |
-| [google/gvisor](https://github.com/google/gvisor) | Application Kernel for Containers | [containers](https://github.com/topics/containers), [docker](https://github.com/topics/docker), [kernel](https://github.com/topics/kernel) |
 | [google/jsonschema-go](https://github.com/google/jsonschema-go) | The Go library for JSON Schema. An official Google project providing a comprehensive toolkit for validation, reflection, and schema construction. |  |
 | [google/keep-sorted](https://github.com/google/keep-sorted) | keep-sorted is a language-agnostic formatter that sorts lines between two markers in a larger file. | [developer-tools](https://github.com/topics/developer-tools), [formatter](https://github.com/topics/formatter), [language-agnostic](https://github.com/topics/language-agnostic) |
 | [google/uuid](https://github.com/google/uuid) | Go package for UUIDs based on RFC 4122 and DCE 1.1: Authentication and Security Services. | [go](https://github.com/topics/go), [uuid](https://github.com/topics/uuid) |
@@ -221,6 +220,7 @@ Auto-generated on 2026-11-16T09:23:54Z
 | [grpc-ecosystem/go-grpc-middleware](https://github.com/grpc-ecosystem/go-grpc-middleware) | Golang gRPC Middlewares: interceptor chaining, auth, logging, retries and more. | [authentication](https://github.com/topics/authentication), [generic-functions](https://github.com/topics/generic-functions), [golang](https://github.com/topics/golang) |
 | [grpc-ecosystem/grpc-gateway](https://github.com/grpc-ecosystem/grpc-gateway) | gRPC to JSON proxy generator following the gRPC HTTP spec | [go](https://github.com/topics/go), [grpc](https://github.com/topics/grpc), [grpc-gateway](https://github.com/topics/grpc-gateway) |
 | [grpc/grpc-go](https://github.com/grpc/grpc-go) | The Go language implementation of gRPC. HTTP/2 based RPC | [dogs-over-cats](https://github.com/topics/dogs-over-cats), [giant-robots](https://github.com/topics/giant-robots), [go](https://github.com/topics/go) |
+| [gvisor/gvisor](https://github.com/gvisor/gvisor) | Application Kernel for Containers | [containers](https://github.com/topics/containers), [docker](https://github.com/topics/docker), [kernel](https://github.com/topics/kernel) |
 | [gwuhaolin/livego](https://github.com/gwuhaolin/livego) | live video streaming server in golang | [flash](https://github.com/topics/flash), [flv](https://github.com/topics/flv), [golang](https://github.com/topics/golang) |
 | [hashicorp/consul](https://github.com/hashicorp/consul) | Consul is a distributed, highly available, and data center aware solution to connect and configure applications across dynamic, distributed infrastructure. | [api-gateway](https://github.com/topics/api-gateway), [consul](https://github.com/topics/consul), [ecs](https://github.com/topics/ecs) |
 | [hashicorp/go-multierror](https://github.com/hashicorp/go-multierror) | A Go (golang) package for representing a list of errors as a single error. |  |
@@ -319,7 +319,7 @@ Auto-generated on 2026-11-16T09:23:54Z
 | [nduyhai/gopulse](https://github.com/nduyhai/gopulse) | Lightweight health and readiness checks for Go services |  |
 | [nduyhai/passforge](https://github.com/nduyhai/passforge) | PassForge is a Go library for secure password encoding and verification | [encryption-decryption](https://github.com/topics/encryption-decryption), [golang](https://github.com/topics/golang), [password](https://github.com/topics/password) |
 | [nduyhai/valjean](https://github.com/nduyhai/valjean) | valjean bot |  |
-| [netdata/netdata](https://github.com/netdata/netdata) | The fastest path to AI-powered full stack observability, even for lean teams. | [ai](https://github.com/topics/ai), [alerting](https://github.com/topics/alerting), [cncf](https://github.com/topics/cncf) |
+| [netdata/netdata](https://github.com/netdata/netdata) | Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE · OpenTelemetry · SNMP · NetFlow/IPFIX/sFlow · IPMI · Redfish · 2000+ integrations | [ai](https://github.com/topics/ai), [anomaly-detection](https://github.com/topics/anomaly-detection), [dashboard](https://github.com/topics/dashboard) |
 | [nicksnyder/go-i18n](https://github.com/nicksnyder/go-i18n) | Translate your Go program into multiple languages. | [cldr](https://github.com/topics/cldr), [go](https://github.com/topics/go), [i18n](https://github.com/topics/i18n) |
 | [oapi-codegen/oapi-codegen](https://github.com/oapi-codegen/oapi-codegen) | Generate Go client and server boilerplate from OpenAPI 3 specifications | [go](https://github.com/topics/go), [golang](https://github.com/topics/golang), [openapi](https://github.com/topics/openapi) |
 | [oauth2-proxy/oauth2-proxy](https://github.com/oauth2-proxy/oauth2-proxy) | A reverse proxy that provides authentication with Google, Azure, OpenID Connect and many more identity providers. | [cloud-infrastructure](https://github.com/topics/cloud-infrastructure), [hacktoberfest](https://github.com/topics/hacktoberfest), [oauth2](https://github.com/topics/oauth2) |
