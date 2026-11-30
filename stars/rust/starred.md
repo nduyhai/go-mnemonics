@@ -1,6 +1,6 @@
 # 🌟 Rust Repositories Starred by [@nduyhai](https://github.com/nduyhai)
 
-Auto-generated on 2026-11-23T10:35:47Z
+Auto-generated on 2026-11-30T11:24:32Z
 
 | Name | Description | Topics |
 |------|-------------|-------|
@@ -28,7 +28,7 @@ Auto-generated on 2026-11-23T10:35:47Z
 | [cloudflare/pingora](https://github.com/cloudflare/pingora) | A library for building fast, reliable and evolvable network services. |  |
 | [cloudflare/quiche](https://github.com/cloudflare/quiche) | 🥧 Savoury implementation of the QUIC transport protocol and HTTP/3 | [http3](https://github.com/topics/http3), [network-programming](https://github.com/topics/network-programming), [protocol](https://github.com/topics/protocol) |
 | [cloudflare/workers-rs](https://github.com/cloudflare/workers-rs) | Write Cloudflare Workers in 100% Rust via WebAssembly | [cloudflare](https://github.com/topics/cloudflare), [ffi](https://github.com/topics/ffi), [rust](https://github.com/topics/rust) |
-| [codewhale-hq/Codewhale](https://github.com/codewhale-hq/Codewhale) | An open-source coding agent for your terminal, written in Rust. It works with any model, can split one task across several agents, and every line of it is yours to read. | [agent-client-protocol](https://github.com/topics/agent-client-protocol), [agent-orchestration](https://github.com/topics/agent-orchestration), [ai-agent](https://github.com/topics/ai-agent) |
+| [codewhale-hq/Codewhale](https://github.com/codewhale-hq/Codewhale) | Open-source Rust coding agent for terminal, web, and desktop. Any model, multi-agent fleets, MCP & plugins, OS sandboxing, and session receipts. | [agent-client-protocol](https://github.com/topics/agent-client-protocol), [agent-orchestration](https://github.com/topics/agent-orchestration), [ai-agent](https://github.com/topics/ai-agent) |
 | [dandavison/delta](https://github.com/dandavison/delta) | A syntax-highlighting interface for git, diff, blame, and grep/ripgrep | [color-themes](https://github.com/topics/color-themes), [delta](https://github.com/topics/delta), [diff](https://github.com/topics/diff) |
 | [dragonflyoss/nydus](https://github.com/dragonflyoss/nydus) | Nydus - a reliable, high-performance on-demand load filesytem framework for container image and data distribution. | [accelerator](https://github.com/topics/accelerator), [container](https://github.com/topics/container), [container-image](https://github.com/topics/container-image) |
 | [ekzhang/bore](https://github.com/ekzhang/bore) | 🕳 bore is a simple CLI tool for making tunnels to localhost | [cli](https://github.com/topics/cli), [localhost](https://github.com/topics/localhost), [networking](https://github.com/topics/networking) |
@@ -91,5 +91,4 @@ Auto-generated on 2026-11-23T10:35:47Z
 | [warp-tech/warpgate](https://github.com/warp-tech/warpgate) | Fully transparent SSH, HTTPS, Kubernetes, database and RDP/VNC bastion/PAM that doesn't need additional client-side software | [bastion](https://github.com/topics/bastion), [bastion-host](https://github.com/topics/bastion-host), [https](https://github.com/topics/https) |
 | [wezterm/wezterm](https://github.com/wezterm/wezterm) | A GPU-accelerated cross-platform terminal emulator and multiplexer written by @wez and implemented in Rust | [rust](https://github.com/topics/rust), [serial](https://github.com/topics/serial), [serial-port](https://github.com/topics/serial-port) |
 | [xai-org/x-algorithm](https://github.com/xai-org/x-algorithm) | Algorithm powering the For You feed on X |  |
-| [zama-ai/fhevm](https://github.com/zama-ai/fhevm) | FHEVM, a full-stack framework for integrating Fully Homomorphic Encryption (FHE) with blockchain applications | [blockchain](https://github.com/topics/blockchain), [fhe](https://github.com/topics/fhe), [privacy](https://github.com/topics/privacy) |
 | [zed-industries/zed](https://github.com/zed-industries/zed) | Code at the speed of thought – Zed is a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter. | [gpui](https://github.com/topics/gpui), [rust-lang](https://github.com/topics/rust-lang), [text-editor](https://github.com/topics/text-editor) |

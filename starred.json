@@ -60,7 +60,7 @@
   {
     "name": "cskwork/scopeweaver",
     "url": "https://github.com/cskwork/scopeweaver",
-    "description": "ScopeWeaver: English and Korean localization of ARTEX, with preserved AGPL-3.0 attribution.",
+    "description": "Self-hosted multi-agent security exploration console (Go, embedded Next.js, PostgreSQL, 6 locales, AGPL-3.0).",
     "language": "Go",
     "topics": []
   },
@@ -1250,7 +1250,7 @@
   {
     "name": "codewhale-hq/Codewhale",
     "url": "https://github.com/codewhale-hq/Codewhale",
-    "description": "An open-source coding agent for your terminal, written in Rust. It works with any model, can split one task across several agents, and every line of it is yours to read.",
+    "description": "Open-source Rust coding agent for terminal, web, and desktop. Any model, multi-agent fleets, MCP \u0026 plugins, OS sandboxing, and session receipts.",
     "language": "Rust",
     "topics": [
       "agent-client-protocol",
@@ -1560,22 +1560,26 @@
     "description": "AI Coding Agent Multiplexer",
     "language": "Go",
     "topics": [
-      "acp",
-      "ai-agent",
-      "ai-agent-tools",
+      "agent-orchestration",
+      "agentic-ai",
       "ai-agents",
+      "ai-coding",
+      "antigravity",
       "claude-code",
       "codex",
-      "cursor-ai",
+      "coding-agents",
+      "cursor",
+      "desktop-app",
+      "developer-tools",
+      "git-worktree",
       "github-copilot",
-      "goose",
-      "kilo",
-      "kilocode",
+      "local-first",
       "multi-agent",
       "opencode",
       "pi-coding-agent",
-      "reasonix",
-      "zcode"
+      "self-hosted",
+      "terminal",
+      "vibe-coding"
     ]
   },
   {
@@ -1832,23 +1836,6 @@
       "react",
       "storybook",
       "typescript"
-    ]
-  },
-  {
-    "name": "AIPentest/CyberStrikeAI",
-    "url": "https://github.com/AIPentest/CyberStrikeAI",
-    "description": "The system of action for AI-native cybersecurity—where intent becomes governed execution, evidence becomes operational memory, and every operation improves the next.",
-    "language": "Go",
-    "topics": [
-      "ai",
-      "ai-agents",
-      "ai-cybersecurity",
-      "ai-hacking",
-      "ai-penetration-testing",
-      "ai-security-tool",
-      "ctf-tools",
-      "mcp",
-      "pentesting-tools"
     ]
   },
   {
@@ -2403,7 +2390,6 @@
       "component-analysis",
       "cyclonedx",
       "devsecops",
-      "hacktoberfest",
       "nvd",
       "ossindex",
       "owasp",
@@ -3936,7 +3922,6 @@
       "libp2p",
       "llama",
       "llm",
-      "mamba",
       "mcp",
       "musicgen",
       "object-detection",
@@ -5402,17 +5387,6 @@
     ]
   },
   {
-    "name": "zama-ai/fhevm",
-    "url": "https://github.com/zama-ai/fhevm",
-    "description": "FHEVM, a full-stack framework for integrating Fully Homomorphic Encryption (FHE) with blockchain applications",
-    "language": "Rust",
-    "topics": [
-      "blockchain",
-      "fhe",
-      "privacy"
-    ]
-  },
-  {
     "name": "google/comprehensive-rust",
     "url": "https://github.com/google/comprehensive-rust",
     "description": "This is the Rust course used by the Android team at Google. It provides you the material to quickly teach Rust.",
@@ -6465,7 +6439,7 @@
   {
     "name": "gosom/google-maps-scraper",
     "url": "https://github.com/gosom/google-maps-scraper",
-    "description": "scrape data  from Google Maps. Extracts data such as the name, address, phone number, website URL, rating,  reviews number, latitude and longitude, reviews,email and more for each place",
+    "description": "Open-source Google Maps scraper for business listings. Export phone numbers, websites, ratings, and reviews to CSV or JSONL. Run it locally with the CLI, web UI, or REST API, or connect your AI agent through the built-in MCP server.",
     "language": "Go",
     "topics": [
       "agent-skills",
@@ -7862,7 +7836,7 @@
   {
     "name": "browser-use/browser-use",
     "url": "https://github.com/browser-use/browser-use",
-    "description": "Open-source Python library for AI browser agents, plus Browser Use Cloud: stealth browsers and a hosted agent API.",
+    "description": "Browser Use: open source browser agent infrastructure",
     "language": "Python",
     "topics": [
       "ai-agents",
@@ -10146,7 +10120,7 @@
   {
     "name": "ollama/ollama",
     "url": "https://github.com/ollama/ollama",
-    "description": "Get up and running with Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
+    "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
     "language": "Go",
     "topics": [
       "deepseek",
@@ -12155,7 +12129,7 @@
   {
     "name": "apache/incubator-seata-go",
     "url": "https://github.com/apache/incubator-seata-go",
-    "description": "Go Implementation For Seata",
+    "description": "Go implementation of Apache Seata (incubating)",
     "language": "Go",
     "topics": [
       "at",
@@ -15754,7 +15728,7 @@
   {
     "name": "ohmyzsh/ohmyzsh",
     "url": "https://github.com/ohmyzsh/ohmyzsh",
-    "description": "🙃   A delightful community-driven (with 2,500+ contributors) framework for managing your zsh configuration. Includes 300+ optional plugins (rails, git, macOS, hub, docker, homebrew, node, php, python, etc), 140+ themes to spice up your morning, and an auto-update tool that makes it easy to keep up with the latest updates from the community.",
+    "description": "🙃 A delightful, community-driven framework for managing your zsh configuration. Built by 2,600+ contributors, with hundreds of plugins (git, rails, laravel, node, python, docker, kubectl, aws, and more), themes to spice up your terminal, and automatic updates to keep your command line feeling like home.",
     "language": "Shell",
     "topics": [
       "cli",
@@ -16612,7 +16586,7 @@
   {
     "name": "0xInfection/Awesome-WAF",
     "url": "https://github.com/0xInfection/Awesome-WAF",
-    "description": "Everything about Web Application Firewalls (WAFs) from Security Standpoint! 🔥",
+    "description": "Everything about Web Application Firewalls (WAFs) from a security eyelens! 🔥",
     "language": "Python",
     "topics": [
       "awesome",
@@ -18713,7 +18687,7 @@
     "name": "grafana/grafana",
     "url": "https://github.com/grafana/grafana",
     "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more. ",
-    "language": "TypeScript",
+    "language": "Go",
     "topics": [
       "alerting",
       "analytics",
@@ -19431,6 +19405,7 @@
     "description": "Application Kernel for Containers",
     "language": "Go",
     "topics": [
+      "cncf",
       "containers",
       "docker",
       "kernel",
@@ -20808,7 +20783,7 @@
     "name": "ziishaned/learn-regex",
     "url": "https://github.com/ziishaned/learn-regex",
     "description": "Learn regex the easy way",
-    "language": "Unknown",
+    "language": "Python",
     "topics": [
       "learn-regex",
       "regex",
