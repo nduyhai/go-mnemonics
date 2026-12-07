@@ -1,5 +1,62 @@
 [
   {
+    "name": "krakend/krakend-ce",
+    "url": "https://github.com/krakend/krakend-ce",
+    "description": "KrakenD Community Edition: High-performance, stateless, declarative, API Gateway written in Go.",
+    "language": "Go",
+    "topics": [
+      "ai-gateway",
+      "api-gateway",
+      "apis",
+      "async",
+      "backend-services",
+      "cloud-native",
+      "docker",
+      "go",
+      "golang",
+      "graphql",
+      "microservice",
+      "microservices",
+      "nats",
+      "reverse-proxy"
+    ]
+  },
+  {
+    "name": "maximhq/bifrost",
+    "url": "https://github.com/maximhq/bifrost",
+    "description": "Open-source, high-performance AI gateway that works as your LLM gateway, MCP gateway and agent gateway. One OpenAI-compatible API for 10,000+ models, with failover, load balancing, semantic caching, virtual keys, budgets and MCP Code Mode. Works with any SDK or agent and adds under 200µs of overhead at 5k RPS.",
+    "language": "Go",
+    "topics": [
+      "agent-gateway",
+      "ai-gateway",
+      "ai-governance",
+      "api-gateway",
+      "claude-code",
+      "coding-agents",
+      "failover",
+      "gateway",
+      "guardrails",
+      "llm-cost",
+      "llm-gateway",
+      "llm-observability",
+      "llm-proxy",
+      "llm-router",
+      "load-balancing",
+      "mcp-gateway",
+      "model-context-protocol",
+      "model-router",
+      "openai-compatible",
+      "semantic-cache"
+    ]
+  },
+  {
+    "name": "openai/evals",
+    "url": "https://github.com/openai/evals",
+    "description": "Evals is a framework for evaluating LLMs and LLM systems, and an open-source registry of benchmarks.",
+    "language": "Python",
+    "topics": []
+  },
+  {
     "name": "Tencent/LoopForge",
     "url": "https://github.com/Tencent/LoopForge",
     "description": "Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex and Claude Code with scripts and human approval gates. Includes Local workflows for coding assistants.",
@@ -388,7 +445,13 @@
     "url": "https://github.com/superdurable/dex",
     "description": "Durable Execution(D-EX). No Replay, Zero Dependencies. Forked from iWF of IndeedEng by the creator. ",
     "language": "Rust",
-    "topics": []
+    "topics": [
+      "durable-execution",
+      "durable-functions",
+      "durable-objects",
+      "durable-timers",
+      "workflow"
+    ]
   },
   {
     "name": "outline/outline",
@@ -421,7 +484,7 @@
   {
     "name": "cathrynlavery/diagram-design",
     "url": "https://github.com/cathrynlavery/diagram-design",
-    "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+    "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
     "language": "HTML",
     "topics": [
       "agent-skills",
@@ -1766,9 +1829,15 @@
   {
     "name": "garrytan/gstack",
     "url": "https://github.com/garrytan/gstack",
-    "description": "Use Garry Tan's exact Claude Code setup: 23 opinionated tools that serve as CEO, Designer, Eng Manager, Release Manager, Doc Engineer, and QA",
+    "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
     "language": "TypeScript",
-    "topics": []
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "code-review",
+      "codex"
+    ]
   },
   {
     "name": "yonahd/kor",
@@ -2262,6 +2331,7 @@
     "topics": [
       "api",
       "api-client",
+      "asyncapi",
       "docs",
       "http-client",
       "openapi",
@@ -6759,8 +6829,8 @@
   {
     "name": "NanmiCoder/MediaCrawler",
     "url": "https://github.com/NanmiCoder/MediaCrawler",
-    "description": "小红书笔记 | 评论爬虫、抖音视频 | 评论爬虫、快手视频 | 评论爬虫、B 站视频 ｜ 评论爬虫、微博帖子 ｜ 评论爬虫、百度贴吧帖子 ｜ 百度贴吧评论回复爬虫  | 知乎问答文章｜评论爬虫",
-    "language": "Python",
+    "description": "该项目已永久停止维护，所有历史代码已彻底删除。This project is permanently discontinued and all source code has been deleted.",
+    "language": "Unknown",
     "topics": []
   },
   {
@@ -7111,8 +7181,8 @@
     ]
   },
   {
-    "name": "GoogleCloudPlatform/kubectl-ai",
-    "url": "https://github.com/GoogleCloudPlatform/kubectl-ai",
+    "name": "gke-labs/kubectl-ai",
+    "url": "https://github.com/gke-labs/kubectl-ai",
     "description": "AI powered Kubernetes Assistant",
     "language": "Go",
     "topics": [
@@ -7979,7 +8049,7 @@
     "name": "elizaOS/eliza",
     "url": "https://github.com/elizaOS/eliza",
     "description": "Open source agentic operating system",
-    "language": "Java",
+    "language": "TypeScript",
     "topics": [
       "agent",
       "agentic",
@@ -8444,25 +8514,25 @@
     "description": "LangChain4j is an idiomatic, open-source Java library for building LLM-powered applications on the JVM. It offers a unified API over popular LLM providers and vector stores, and makes implementing tool calling (including MCP support), agents and RAG easy. It integrates seamlessly with enterprise Java frameworks like Quarkus and Spring Boot.",
     "language": "Java",
     "topics": [
+      "agentic-ai",
+      "agents",
+      "ai-agents",
       "anthropic",
-      "chatgpt",
-      "chroma",
       "embeddings",
+      "function-calling",
       "gemini",
-      "gpt",
-      "huggingface",
+      "generative-ai",
       "java",
+      "jvm",
       "langchain",
-      "llama",
       "llm",
-      "llms",
-      "milvus",
+      "mcp",
       "ollama",
-      "onnx",
       "openai",
-      "openai-api",
-      "pgvector",
-      "pinecone",
+      "quarkus",
+      "rag",
+      "spring-boot",
+      "tool-calling",
       "vector-database"
     ]
   },
@@ -10997,12 +11067,14 @@
   {
     "name": "conductor-oss/conductor",
     "url": "https://github.com/conductor-oss/conductor",
-    "description": "Conductor is an event driven agentic workflow engine providing durable and highly resilient execution engine for applications and AI Agents",
+    "description": "Durable workflow and agent orchestration. Open-source durable execution for workflows, microservices, and AI agents. Created at Netflix.",
     "language": "Java",
     "topics": [
+      "agent-framework",
+      "agent-orchestration",
+      "agentic-workflow",
       "distributed-systems",
       "durable-execution",
-      "grpc",
       "java",
       "javascript",
       "microservice-orchestration",
@@ -11010,7 +11082,6 @@
       "orchestrator",
       "reactjs",
       "spring-boot",
-      "workflow-automation",
       "workflow-engine",
       "workflow-management",
       "workflows"
@@ -13230,7 +13301,7 @@
     "name": "open-metadata/OpenMetadata",
     "url": "https://github.com/open-metadata/OpenMetadata",
     "description": "The Open Context Layer for Data and AI ,  OpenMetadata is the open platform for building trusted data context and business semantics for humans, AI assistants, and agents.",
-    "language": "TypeScript",
+    "language": "Java",
     "topics": [
       "context",
       "context-layer",
@@ -13856,7 +13927,6 @@
     "topics": [
       "autoscaling",
       "event-driven",
-      "hacktoberfest",
       "keda",
       "kubernetes",
       "serverless"
@@ -18794,16 +18864,18 @@
       "evaluation",
       "langchain",
       "llm-evaluation",
+      "llm-observability",
       "llmops",
       "machine-learning",
-      "ml",
       "mlflow",
       "mlops",
       "model-management",
       "observability",
       "open-source",
       "openai",
-      "prompt-engineering"
+      "prompt-engineering",
+      "self-hosted",
+      "tracing"
     ]
   },
   {
@@ -20326,13 +20398,14 @@
       "docker",
       "eureka",
       "grafana",
-      "hystrix",
+      "helm",
+      "kubernetes",
       "micrometer",
       "microservices",
-      "opentelemetry",
       "prometheus",
       "resilience4j",
-      "ribbon",
+      "spring-ai",
+      "spring-boot",
       "spring-boot-admin",
       "spring-cloud",
       "vuejs",

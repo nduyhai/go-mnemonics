@@ -1,6 +1,6 @@
 # 🌟 Rust Repositories Starred by [@nduyhai](https://github.com/nduyhai)
 
-Auto-generated on 2026-11-30T11:24:32Z
+Auto-generated on 2026-12-07T11:18:08Z
 
 | Name | Description | Topics |
 |------|-------------|-------|
@@ -76,7 +76,7 @@ Auto-generated on 2026-11-30T11:24:32Z
 | [slatedb/slatedb](https://github.com/slatedb/slatedb) | A cloud native embedded storage engine built on object storage. | [database](https://github.com/topics/database), [embedded-database](https://github.com/topics/embedded-database), [lsm-tree](https://github.com/topics/lsm-tree) |
 | [starship/starship](https://github.com/starship/starship) | ☄🌌️  The minimal, blazing-fast, and infinitely customizable prompt for any shell! | [bash](https://github.com/topics/bash), [fish](https://github.com/topics/fish), [fish-prompt](https://github.com/topics/fish-prompt) |
 | [summer-rs/summer-rs](https://github.com/summer-rs/summer-rs) | 🍃summer-rs is a application framework written in rust inspired by java's spring-boot | [axum](https://github.com/topics/axum), [cron-job](https://github.com/topics/cron-job), [kafka](https://github.com/topics/kafka) |
-| [superdurable/dex](https://github.com/superdurable/dex) | Durable Execution(D-EX). No Replay, Zero Dependencies. Forked from iWF of IndeedEng by the creator.  |  |
+| [superdurable/dex](https://github.com/superdurable/dex) | Durable Execution(D-EX). No Replay, Zero Dependencies. Forked from iWF of IndeedEng by the creator.  | [durable-execution](https://github.com/topics/durable-execution), [durable-functions](https://github.com/topics/durable-functions), [durable-objects](https://github.com/topics/durable-objects) |
 | [tauri-apps/tauri](https://github.com/tauri-apps/tauri) | Build smaller, faster, and more secure desktop and mobile applications with a web frontend. | [app-framework](https://github.com/topics/app-framework), [cross-platform](https://github.com/topics/cross-platform), [desktop](https://github.com/topics/desktop) |
 | [tensorzero/tensorzero](https://github.com/tensorzero/tensorzero) | TensorZero is an open-source LLMOps platform that unifies an LLM gateway, observability, evaluation, optimization, and experimentation. | [ai](https://github.com/topics/ai), [ai-engineering](https://github.com/topics/ai-engineering), [anthropic](https://github.com/topics/anthropic) |
 | [tikv/tikv](https://github.com/tikv/tikv) | Distributed transactional key-value database, originally created to complement TiDB | [cncf](https://github.com/topics/cncf), [consensus](https://github.com/topics/consensus), [distributed-transactions](https://github.com/topics/distributed-transactions) |
