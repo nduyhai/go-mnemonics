@@ -1,5 +1,47 @@
 [
   {
+    "name": "cloudflare/security-audit-skill",
+    "url": "https://github.com/cloudflare/security-audit-skill",
+    "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+    "language": "JavaScript",
+    "topics": []
+  },
+  {
+    "name": "victordibia/designing-multiagent-systems",
+    "url": "https://github.com/victordibia/designing-multiagent-systems",
+    "description": "Building LLM-Enabled Multi Agent Applications from Scratch",
+    "language": "Python",
+    "topics": [
+      "agents",
+      "autogen",
+      "generative-ai",
+      "large-language-models",
+      "multiagent-systems"
+    ]
+  },
+  {
+    "name": "AmoyLab/Unla",
+    "url": "https://github.com/AmoyLab/Unla",
+    "description": "🧩 MCP Gateway - A lightweight gateway service that instantly transforms existing MCP Servers and APIs into MCP servers with zero code changes. Features Docker deployment and management UI, requiring no infrastructure modifications.",
+    "language": "TypeScript",
+    "topics": [
+      "awesome",
+      "mcp",
+      "mcp-adapter",
+      "mcp-gateway",
+      "mcp-server",
+      "rest-to-mcp",
+      "restful-to-mcp"
+    ]
+  },
+  {
+    "name": "PacktPublishing/Design-Multi-Agent-AI-Systems-Using-MCP-and-A2A",
+    "url": "https://github.com/PacktPublishing/Design-Multi-Agent-AI-Systems-Using-MCP-and-A2A",
+    "description": "Design Multi-Agent AI Systems Using MCP and A2A, by Packt Publishing",
+    "language": "Python",
+    "topics": []
+  },
+  {
     "name": "krakend/krakend-ce",
     "url": "https://github.com/krakend/krakend-ce",
     "description": "KrakenD Community Edition: High-performance, stateless, declarative, API Gateway written in Go.",
@@ -1231,7 +1273,7 @@
     "name": "AI-Unified-Process/marketplace",
     "url": "https://github.com/AI-Unified-Process/marketplace",
     "description": "",
-    "language": "Python",
+    "language": "Java",
     "topics": []
   },
   {
@@ -2201,7 +2243,7 @@
     "name": "anomalyco/opencode",
     "url": "https://github.com/anomalyco/opencode",
     "description": "The open source coding agent.",
-    "language": "TypeScript",
+    "language": "Rust",
     "topics": []
   },
   {
@@ -2288,9 +2330,9 @@
     ]
   },
   {
-    "name": "VoltAgent/awesome-agent-skills",
-    "url": "https://github.com/VoltAgent/awesome-agent-skills",
-    "description": "A curated collection of 1000+ agent skills from official dev teams and the community, compatible with Claude Code, Codex, Gemini CLI, Cursor, and more.",
+    "name": "VoltAgent/claude-code-skills",
+    "url": "https://github.com/VoltAgent/claude-code-skills",
+    "description": "Claude Code skills: a curated collection of 1000+ agent skills from official dev teams and the community, compatible with Claude Code, Codex, Gemini CLI, Cursor, and more.",
     "language": "Unknown",
     "topics": [
       "agent-skills",
@@ -2955,7 +2997,7 @@
   {
     "name": "cncf/curriculum",
     "url": "https://github.com/cncf/curriculum",
-    "description": "📚Open Source Curriculum for CNCF Certification Courses",
+    "description": "📚 Exam curricula for CNCF certifications: the domains, weightings and competencies each exam covers",
     "language": "Unknown",
     "topics": [
       "cncf"
@@ -7906,13 +7948,14 @@
   {
     "name": "browser-use/browser-use",
     "url": "https://github.com/browser-use/browser-use",
-    "description": "Browser Use: open source browser agent infrastructure",
+    "description": "Stealth browser infrastructure for AI agents. 90.5% through bot walls on Stealth Bench V2, #1 of 7.",
     "language": "Python",
     "topics": [
       "ai-agents",
       "ai-tools",
       "browser-agent",
       "browser-automation",
+      "browser-infrastructure",
       "browser-use",
       "cdp",
       "cloud-browser",
@@ -16913,7 +16956,7 @@
     "name": "JetBrains/intellij-community",
     "url": "https://github.com/JetBrains/intellij-community",
     "description": "IntelliJ IDEA \u0026 IntelliJ Platform",
-    "language": "Java",
+    "language": "Kotlin",
     "topics": [
       "code-editor",
       "ide",
@@ -20960,8 +21003,8 @@
     ]
   },
   {
-    "name": "XRPLF/rippled",
-    "url": "https://github.com/XRPLF/rippled",
+    "name": "XRPLF/xrpld",
+    "url": "https://github.com/XRPLF/xrpld",
     "description": "Decentralized cryptocurrency blockchain daemon implementing the XRP Ledger protocol in C++",
     "language": "C++",
     "topics": [
@@ -21184,17 +21227,23 @@
     ]
   },
   {
-    "name": "lets-blade/blade",
-    "url": "https://github.com/lets-blade/blade",
-    "description": ":rocket: Lightning fast and elegant mvc framework for Java8",
+    "name": "bladejava/blade",
+    "url": "https://github.com/bladejava/blade",
+    "description": "Full-stack Java for coding agents: Postgres, login, typed React pages, durable jobs and MCP in one project.",
     "language": "Java",
     "topics": [
-      "blade",
-      "java8",
-      "mvc-framework",
-      "netty4",
-      "restful",
-      "template-engine"
+      "ai-agents",
+      "claude-code",
+      "coding-agents",
+      "durable-execution",
+      "full-stack",
+      "java",
+      "java-framework",
+      "mcp",
+      "postgresql",
+      "react",
+      "typescript",
+      "web-framework"
     ]
   },
   {

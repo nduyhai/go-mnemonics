@@ -1,6 +1,6 @@
 # 🌟 Rust Repositories Starred by [@nduyhai](https://github.com/nduyhai)
 
-Auto-generated on 2026-12-07T11:18:08Z
+Auto-generated on 2026-12-14T17:10:08Z
 
 | Name | Description | Topics |
 |------|-------------|-------|
@@ -19,6 +19,7 @@ Auto-generated on 2026-12-07T11:18:08Z
 | [agentgateway/agentgateway](https://github.com/agentgateway/agentgateway) | Next Generation Agentic Proxy for AI Agents and MCP servers | [agents](https://github.com/topics/agents), [ai](https://github.com/topics/ai), [ai-gateway](https://github.com/topics/ai-gateway) |
 | [akitaonrails/ai-memory](https://github.com/akitaonrails/ai-memory) | Solution for long term memory for agent coding CLIs and to facilitate handoff between different agent vendors |  |
 | [ankitects/anki](https://github.com/ankitects/anki) | Anki is a smart spaced repetition flashcard program |  |
+| [anomalyco/opencode](https://github.com/anomalyco/opencode) | The open source coding agent. |  |
 | [aome510/spotify-player](https://github.com/aome510/spotify-player) | A Spotify player in the terminal with full feature parity | [cli](https://github.com/topics/cli), [music](https://github.com/topics/music), [music-player](https://github.com/topics/music-player) |
 | [apache/maka](https://github.com/apache/maka) | Apache Maka (Incubating) is a high-performance agent workspace that keeps a complete record of everything it did. | [agent-runtime](https://github.com/topics/agent-runtime), [ai](https://github.com/topics/ai), [ai-agent](https://github.com/topics/ai-agent) |
 | [awslabs/mountpoint-s3](https://github.com/awslabs/mountpoint-s3) | A simple, high-throughput file client for mounting an Amazon S3 bucket as a local file system. | [aws](https://github.com/topics/aws), [filesystem](https://github.com/topics/filesystem), [fuse](https://github.com/topics/fuse) |
